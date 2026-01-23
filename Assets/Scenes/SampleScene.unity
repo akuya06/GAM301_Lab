@@ -526,6 +526,7 @@ GameObject:
   - component: {fileID: 330585545}
   - component: {fileID: 330585544}
   - component: {fileID: 330585547}
+  - component: {fileID: 330585548}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -651,6 +652,21 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!114 &330585548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ef3b206d3a27c94d85af668477e4ef3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  target: {fileID: 1301725791}
+  offset: {x: 0, y: 30, z: -80}
+  smoothSpeed: 0.125
 --- !u!1 &393479374
 GameObject:
   m_ObjectHideFlags: 0
@@ -669,7 +685,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!65 &393479375
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -941,12 +957,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 781c86dd6fcba1841aae398baf07396d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  object1: {fileID: 393479374}
-  object2: {fileID: 2140060352}
-  object3: {fileID: 1625899068}
-  targetPosition1: {x: 559.9, y: 108.39, z: -317.3}
-  targetPosition2: {x: 448.7, y: 300.5, z: -338}
-  targetPosition3: {x: 301.6, y: 128.23, z: -332.7}
+  objectsToMove: []
   moveDuration: 2
 --- !u!114 &536783099
 MonoBehaviour:
@@ -982,7 +993,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &543492709
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1333,6 +1344,7 @@ GameObject:
   - component: {fileID: 1301725789}
   - component: {fileID: 1301725788}
   - component: {fileID: 1301725787}
+  - component: {fileID: 1301725792}
   m_Layer: 0
   m_Name: Cannon
   m_TagString: Untagged
@@ -1447,6 +1459,24 @@ Transform:
   - {fileID: 578702976}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1301725792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1301725786}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4f3c0380b5265743bc9dd9b30875b4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveSpeed: 6
+  turnSpeed: 90
+  turretPitchSpeed: 30
+  pitchClamp: {x: -10, y: 80}
+  turretPivot: {fileID: 2043293204}
+  muzzle: {fileID: 578702975}
 --- !u!1 &1443810817
 GameObject:
   m_ObjectHideFlags: 0
@@ -1574,7 +1604,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!65 &1625899069
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1792,7 +1822,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!65 &2140060353
 BoxCollider:
   m_ObjectHideFlags: 0
